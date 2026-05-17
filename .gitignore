@@ -1,0 +1,11 @@
+.venv/
+.env
+downloads/
+__pycache__/
+*.pyc
+.idea/.venv/
+.env
+downloads/
+__pycache__/
+*.pyc
+.idea/
